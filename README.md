@@ -112,6 +112,7 @@ Selected sources commonly referenced in evidence-based longevity research:
 ## 🛠 Tools & Resources
 
 - Biomarker reference ranges
+- [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition platform with public calculators, athlete profiles, and transparent leaderboards for tracking age-reduction progress.
 - Risk calculators and health dashboards
 - Wearables and data aggregation platforms
 
