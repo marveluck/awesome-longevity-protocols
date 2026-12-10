@@ -95,6 +95,10 @@ Dynamic filtered views grouping interventions and diagnostics by system.
   https://longevity-protocols.com/en/blog/
   Long-form articles, analyses, and strategic perspectives on longevity.
 
+- **Hackedself**  
+  https://hackedself.com/  
+  Evidence-first biohacking and longevity articles: protocol dosing, effect-size audits, and cost-per-session math.
+
 ---
 
 ## 📑 Scientific Sources & Journals
