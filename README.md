@@ -116,6 +116,7 @@ Selected sources commonly referenced in evidence-based longevity research:
 ## 🛠 Tools & Resources
 
 - Biomarker reference ranges
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health reference directory with 16 browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c, lipids, HOMA-IR), 5 installable `SKILL.md` agent skills, and a zero-auth Remote MCP server.
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition platform with public calculators, athlete profiles, and transparent leaderboards for tracking age-reduction progress.
 - Risk calculators and health dashboards
 - Wearables and data aggregation platforms
