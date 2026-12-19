@@ -118,6 +118,7 @@ Selected sources commonly referenced in evidence-based longevity research:
 - Biomarker reference ranges
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition platform with public calculators, athlete profiles, and transparent leaderboards for tracking age-reduction progress.
 - Risk calculators and health dashboards
+- [Japanese Tea Brewing & Caffeine Open Dataset](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data) - CC-BY-4.0 CSV/JSON dataset of caffeine, L-theanine, and catechin ranges across Japanese teas and USDA/CSPI coffee benchmarks (paired with a free, no-login [Japanese Tea Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)); for educational reference only, not medical advice.
 - Wearables and data aggregation platforms
 
 ---
