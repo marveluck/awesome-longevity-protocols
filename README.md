@@ -117,6 +117,7 @@ Selected sources commonly referenced in evidence-based longevity research:
 
 - Biomarker reference ranges
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition platform with public calculators, athlete profiles, and transparent leaderboards for tracking age-reduction progress.
+- [PepVault](https://pepvault.app/peptides) - Free library of 112 peptides with half-lives and evidence levels.
 - Risk calculators and health dashboards
 - Wearables and data aggregation platforms
 
