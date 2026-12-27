@@ -118,6 +118,7 @@ Selected sources commonly referenced in evidence-based longevity research:
 - Biomarker reference ranges
 - [Longevity World Cup](https://longevityworldcup.com/) - Open-source biological-age competition platform with public calculators, athlete profiles, and transparent leaderboards for tracking age-reduction progress.
 - Risk calculators and health dashboards
+- [TrialLedger](https://trialledger.pages.dev/) - Filterable static table and CSV export of 423 human interventional aging trials pulled directly from ClinicalTrials.gov API v2.
 - Wearables and data aggregation platforms
 
 ---
